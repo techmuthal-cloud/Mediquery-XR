@@ -1,0 +1,7 @@
+{
+  "name": "MediQuery XR",
+  "description": "Educational medical triage demo using AI capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
